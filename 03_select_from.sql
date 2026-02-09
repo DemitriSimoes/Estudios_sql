@@ -1,0 +1,9 @@
+SELECT 
+    IdProduto,
+    DescNomeProduto
+
+FROM 
+    produtos
+-- SELECIONA QUAL TABELA USAR, DENTRO DAS POSSIVEIS CRIADAS NO BANCO DE DADOS
+
+LIMIT 10
